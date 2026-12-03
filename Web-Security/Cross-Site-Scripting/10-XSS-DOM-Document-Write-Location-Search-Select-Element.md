@@ -24,7 +24,7 @@ Exploit a DOM-based XSS vulnerability by controlling the `location.search` sourc
 
 7. Open the modified URL in the browser. The injected image fails to load, triggering the `onerror` event and executing `alert(1)`.
 
-**Example URL:**
+**Example URL (this worked ):**
 
 ```text
 product?productId=1&storeId="></select><img%20src=1%20onerror=alert(1)>
