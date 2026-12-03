@@ -1,0 +1,43 @@
+# Stored XSS into Anchor `href` Attribute with Double Quotes HTML-Encoded
+
+**Platform:** PortSwigger Web Security Academy  
+**Category:** Cross-Site Scripting (XSS)  
+**Difficulty:** Apprentice  
+**Status:** Solved
+
+## Objective
+
+Inject JavaScript into a stored anchor `href` attribute and execute `alert(1)` when the comment author's name is clicked.
+
+## Exploitation
+
+1. Submit a comment with a random alphanumeric string in the **Website** field.
+2. Intercept the request using Burp Suite and send it to Repeater.
+3. Reload the post and inspect the reflected Website value in the anchor `href` attribute.
+4. Replace the Website value with this payload:
+
+```javascript
+javascript:alert(1)
+```
+
+5. Submit the comment and revisit the post.
+6. Click the comment author's name to trigger the JavaScript execution.
+
+## Result
+
+Clicking the comment author's name executes the injected JavaScript and triggers `alert(1)`, successfully solving the lab.
+
+## Key Finding
+
+HTML-encoding double quotes does not prevent XSS when an attacker can inject a JavaScript URL into an anchor's `href` attribute.
+
+## Remediation
+
+- Validate and restrict URL schemes to trusted protocols such as `https`.
+- Reject dangerous schemes such as `javascript:`.
+- Apply context-aware output encoding.
+- Sanitize untrusted URLs before inserting them into HTML attributes.
+
+## Reference
+
+[PortSwigger – Stored XSS into Anchor href Attribute with Double Quotes HTML-Encoded](https://portswigger.net/web-security/cross-site-scripting/contexts/lab-href-attribute-double-quotes-html-encoded)
