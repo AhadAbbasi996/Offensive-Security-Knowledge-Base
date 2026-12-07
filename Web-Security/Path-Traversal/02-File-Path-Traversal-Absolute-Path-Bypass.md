@@ -1,4 +1,4 @@
-# Lab: File path traversal, traversal sequences blocked with absolute path bypass
+# Lab 02 : File path traversal, traversal sequences blocked with absolute path bypass
 
 **Difficulty:** Practitioner  
 **Status:** Solved  
