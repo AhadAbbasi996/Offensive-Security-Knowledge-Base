@@ -1,4 +1,4 @@
-# Lab: File path traversal, simple case
+# Lab 01 : File path traversal, simple case
 
 **Difficulty:** Apprentice  
 **Status:** Solved  
