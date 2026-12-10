@@ -1,4 +1,4 @@
-# Lab: User ID Controlled by Request Parameter
+# Lab 05: User ID Controlled by Request Parameter
 
 - **Platform:** PortSwigger Web Security Academy
 - **Category:** Access Control
