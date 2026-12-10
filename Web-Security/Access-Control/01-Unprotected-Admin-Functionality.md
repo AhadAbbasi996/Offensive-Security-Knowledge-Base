@@ -1,4 +1,4 @@
-# Lab: Unprotected Admin Functionality
+# Lab 01: Unprotected Admin Functionality
 
 - **Platform:** PortSwigger Web Security Academy
 - **Category:** Access Control
