@@ -1,4 +1,4 @@
-# Lab: Remote Code Execution via Web Shell Upload
+# Lab 01: Remote Code Execution via Web Shell Upload
 
 **Difficulty:** APPRENTICE  
 **Status:** Solved
